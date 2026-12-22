@@ -6,6 +6,7 @@
   "main": "proxy.js",
   "scripts": {
     "dev": "node --watch proxy.js",
+    "build": "echo no build needed",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Biohazard786",
